@@ -1,0 +1,7 @@
+*.apk
+*.aab
+*.zip
+cache/
+sdk/
+out/
+Launch-SmartTube.cmd
